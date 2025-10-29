@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MaatruCare Mood Tracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #f9f6fb;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: #4a4a4a;
+        }
+        .container {
+            background-color: #f4e7fa;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(143, 122, 179, 0.3);
+            max-width: 700px;
+            margin: auto;
+        }
+        h2 {
+            color: #6a4d7b;
+            font-weight: 700;
+        }
+        label, select, textarea, button {
+            font-size: 1rem;
+        }
+        button {
+            background-color: #a178d7;
+            border: none;
+            color: #fff;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #7b56a8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="mb-4 text-center">MaatruCare: Mood Tracker</h2>
+        <form method="POST" action="/">
+            <div class="mb-3">
+                <label for="mood_rating" class="form-label">How is your mood today?</label>
+                <select class="form-select" id="mood_rating" name="mood_rating" required>
+                    <option value="" selected disabled>Select your mood</option>
+                    <option value="Very Happy">Very Happy</option>
+                    <option value="Happy">Happy</option>
+                    <option value="Neutral">Neutral</option>
+                    <option value="Sad">Sad</option>
+                    <option value="Very Sad">Very Sad</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="comments" class="form-label">Additional Comments (optional)</label>
+                <textarea class="form-control" id="comments" name="comments" rows="3" placeholder="How are you feeling?"></textarea>
+            </div>
+            <button type="submit" class="btn w-100">Submit Mood</button>
+        </form>
+    </div>
+</body>
+</html>
